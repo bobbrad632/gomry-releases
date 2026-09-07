@@ -1,7 +1,7 @@
 {
-  "versionName": "0.5.6",
-  "versionCode": 24,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.5.6/gomry-v0.5.6.apk",
-  "sha256": "a39b183ccb2a15fd494867cd5d794cdf782341b68d56d43d702184c6b83b1ca5",
-  "notes": "Fix booking colors, parcel card redesign, profile trip chip style."
+  "versionName": "0.5.7",
+  "versionCode": 25,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.5.7/gomry-v0.5.7.apk",
+  "sha256": "d4434e9366a24777c7bc2c4657954e4cf59fefe98325cd60dd40e406d2c390f4",
+  "notes": "Critical fix: app no longer crashes at launch on Android 7-11. Plus booking colors, parcel card and profile restyling, and network rating fix."
 }
