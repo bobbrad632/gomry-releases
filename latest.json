@@ -2,6 +2,6 @@
   "versionName": "0.6.0",
   "versionCode": 28,
   "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.6.0/gomry-v0.6.0.apk",
-  "sha256": "d4434e9366a24777c7bc2c4657954e4cf59fefe98325cd60dd40e406d2c390f4",
+  "sha256": "2111b4d2a7a56328c3d469119895fea1d9a5c5e8d6af02941aa572cf87519468",
   "notes": "Fixes the long freeze on the plain teal screen at launch. Only the few things that decide which screen comes first are done before the app appears; everything else now loads behind the animated splash, with a hard 5-second cap so a slow network can never hold you on a blank screen. Settings has a temporary \"Startup timings\" entry showing where launch time actually goes."
 }
