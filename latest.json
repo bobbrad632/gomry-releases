@@ -1,7 +1,7 @@
 {
-  "versionName": "0.5.9",
-  "versionCode": 27,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.5.9/gomry-v0.5.9.apk",
-  "sha256": "28e3b4fe6152803e67c3b6ca908d4f078f781764783558a1150aaa114d58657d",
-  "notes": "Fixes a broken first launch after installing. The app no longer asks for notification permission before showing anything, Home no longer opens with a missing name and a zero balance, and Network and Explore no longer get stuck loading until you restart. Typing the first digit of the SMS code no longer dismisses the keyboard."
+  "versionName": "0.6.0",
+  "versionCode": 28,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.6.0/gomry-v0.6.0.apk",
+  "sha256": "d4434e9366a24777c7bc2c4657954e4cf59fefe98325cd60dd40e406d2c390f4",
+  "notes": "Fixes the long freeze on the plain teal screen at launch. Only the few things that decide which screen comes first are done before the app appears; everything else now loads behind the animated splash, with a hard 5-second cap so a slow network can never hold you on a blank screen. Settings has a temporary \"Startup timings\" entry showing where launch time actually goes."
 }
