@@ -1,7 +1,7 @@
 {
-  "versionName": "0.5.7",
-  "versionCode": 25,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.5.7/gomry-v0.5.7.apk",
-  "sha256": "d4434e9366a24777c7bc2c4657954e4cf59fefe98325cd60dd40e406d2c390f4",
-  "notes": "Critical fix: app no longer crashes at launch on Android 7-11. Plus booking colors, parcel card and profile restyling, and network rating fix."
+  "versionName": "0.5.8",
+  "versionCode": 26,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.5.8/gomry-v0.5.8.apk",
+  "sha256": "4fd77e2fd57a0843ceeaf4b4500e4e1cc63a1b90da58bb3b197be71708625fb3",
+  "notes": "Contact sync now actually finds people you know. Your phone number is no longer shown to other members. New launch animation that loads your home screen while it plays. Many onboarding fixes: buttons that did nothing are gone, the code boxes accept a pasted or autofilled code, and the app no longer says your phone is verified before you have entered the code. French translation for the intro screens."
 }
