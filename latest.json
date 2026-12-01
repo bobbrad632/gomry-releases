@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.1",
-  "versionCode": 31,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.8.1/gomry-v0.8.1.apk",
-  "sha256": "826576296b73ea5a1dc4c67d50bcc0da52a2d4fbd446eca6874292c8056ef7c5",
-  "notes": "Works better without a connection.\n\nIn airplane mode Home now shows your last loaded data, with a banner saying when it was saved, instead of an empty screen claiming there are no trips. Searches and lists say \"Pas de connexion\" with a retry button instead of spinning forever, and say so differently when the problem is on our side.\n\nAlso: the parcel search no longer says \"no trips\" when it finds no parcels, an empty search offers to include public results or clear the date, and much of the app that was still in English (handover, delivery, Home's booking actions, relative times, credit history) is now in French."
+  "versionName": "0.8.2",
+  "versionCode": 32,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.8.2/gomry-v0.8.2.apk",
+  "sha256": "31e4f968c121f4151a8a45cfd3551301f50db78d1bbdb17bbb223370f1b087dc",
+  "notes": "Notifications and city names in French. Offline launch no longer waits 5 seconds. Home shows requests waiting on you first; Explore shows results as soon as it opens. Fixed: 'Chat later' on a trip opened an unrelated conversation."
 }
