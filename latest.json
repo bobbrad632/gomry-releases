@@ -1,7 +1,7 @@
 {
-  "versionName": "0.6.0",
-  "versionCode": 28,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.6.0/gomry-v0.6.0.apk",
-  "sha256": "2111b4d2a7a56328c3d469119895fea1d9a5c5e8d6af02941aa572cf87519468",
-  "notes": "Fixes the long freeze on the plain teal screen at launch. Only the few things that decide which screen comes first are done before the app appears; everything else now loads behind the animated splash, with a hard 5-second cap so a slow network can never hold you on a blank screen. Settings has a temporary \"Startup timings\" entry showing where launch time actually goes."
+  "versionName": "0.7.0",
+  "versionCode": 29,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.7.0/gomry-v0.7.0.apk",
+  "sha256": "eb1048822a6849ff89ecd63e1b799eda986071700f916ccb7b1922346827e294",
+  "notes": "Parcels now show what is inside them. A new parcel card across the app: a drawing of the contents, the size, the whole description instead of a twelve-character stub, and the sender beside it. Pick a category when you create or edit a parcel. New senders read as new members rather than a zero-star rating.\n\nEditing works. On both the parcel and trip edit screens, Save changes used to close the screen without writing anything. It now saves, and stays disabled until you have changed something.\n\nAlso: French throughout the parcel screens, where deadlines and sizes were still appearing in English, and several buttons that did nothing have been removed."
 }
