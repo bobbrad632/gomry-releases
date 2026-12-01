@@ -1,7 +1,7 @@
 {
-  "versionName": "0.7.0",
-  "versionCode": 29,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.7.0/gomry-v0.7.0.apk",
-  "sha256": "eb1048822a6849ff89ecd63e1b799eda986071700f916ccb7b1922346827e294",
-  "notes": "Parcels now show what is inside them. A new parcel card across the app: a drawing of the contents, the size, the whole description instead of a twelve-character stub, and the sender beside it. Pick a category when you create or edit a parcel. New senders read as new members rather than a zero-star rating.\n\nEditing works. On both the parcel and trip edit screens, Save changes used to close the screen without writing anything. It now saves, and stays disabled until you have changed something.\n\nAlso: French throughout the parcel screens, where deadlines and sizes were still appearing in English, and several buttons that did nothing have been removed."
+  "versionName": "0.8.0",
+  "versionCode": 30,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.8.0/gomry-v0.8.0.apk",
+  "sha256": "3d7ab1b7aef4b94933db17bb097191cd72383e3612cca8347ba011106c8d4973",
+  "notes": "Trip cards now match the parcel cards. Both are built on one shared layout, so a trip and a parcel in the same list read as one family. A trip shows the destination city's artwork, the route, how much space is actually free per size, and the traveller beside it. Your own trips say how many of your slots are already booked.\n\nCities without artwork yet show their initials rather than borrowing another city's skyline.\n\nAlso: French dates and capacity on the trip screens, where they were still appearing in English."
 }
