@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.0",
-  "versionCode": 30,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.8.0/gomry-v0.8.0.apk",
-  "sha256": "3d7ab1b7aef4b94933db17bb097191cd72383e3612cca8347ba011106c8d4973",
-  "notes": "Trip cards now match the parcel cards. Both are built on one shared layout, so a trip and a parcel in the same list read as one family. A trip shows the destination city's artwork, the route, how much space is actually free per size, and the traveller beside it. Your own trips say how many of your slots are already booked.\n\nCities without artwork yet show their initials rather than borrowing another city's skyline.\n\nAlso: French dates and capacity on the trip screens, where they were still appearing in English."
+  "versionName": "0.8.1",
+  "versionCode": 31,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.8.1/gomry-v0.8.1.apk",
+  "sha256": "826576296b73ea5a1dc4c67d50bcc0da52a2d4fbd446eca6874292c8056ef7c5",
+  "notes": "Works better without a connection.\n\nIn airplane mode Home now shows your last loaded data, with a banner saying when it was saved, instead of an empty screen claiming there are no trips. Searches and lists say \"Pas de connexion\" with a retry button instead of spinning forever, and say so differently when the problem is on our side.\n\nAlso: the parcel search no longer says \"no trips\" when it finds no parcels, an empty search offers to include public results or clear the date, and much of the app that was still in English (handover, delivery, Home's booking actions, relative times, credit history) is now in French."
 }
