@@ -1,7 +1,7 @@
 {
-  "versionName": "0.8.3",
-  "versionCode": 33,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.8.3/gomry-v0.8.3.apk",
-  "sha256": "eab0a636af3fa8b5591f71a65c82d0fb3a9ddeab61ee6bebfb102f39bc1cc62b",
-  "notes": "Home opens with your name, credits and language instead of an empty \"Hello\". Cancel a booking or withdraw a request, decline with a reason, full delivery timeline, a Help page, language choice on the login screen, search in Browse People, friends of friends see network items, new city icons, and many fixes."
+  "versionName": "0.8.4",
+  "versionCode": 34,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.8.4/gomry-v0.8.4.apk",
+  "sha256": "a84a071432747676e463d9459aff8e96fd0ccbbeae6e1b66c902a0e63d860f06",
+  "notes": "Faster, steadier launch: no false 'no connection' banner, credits shown without a 0 first, quicker profile pages. Explore search folds away after a search. Saved trips match the other cards and open correctly. Smaller buttons and one-line chips on Network cards, consistent chip weight, new city images."
 }
