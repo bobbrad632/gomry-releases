@@ -1,7 +1,7 @@
 {
-  "versionName": "0.9.3",
-  "versionCode": 38,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.3/gomry-v0.9.3.apk",
-  "sha256": "734845003d94fcc3055a577db1d446ce975928dffe20e7a6aa4eec8370274964",
-  "notes": "Every remaining screen loads in a single request: Trips, Parcels, bookings, booking detail, trip and parcel pages, the wallet. Saved trips are now stored with your account, so they follow you to another phone."
+  "versionName": "0.9.4",
+  "versionCode": 39,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.4/gomry-v0.9.4.apk",
+  "sha256": "7354da423fed22365753d94d566406b0a70fbf6e94f20cf458911bf8f46f3c26",
+  "notes": "Accepting and sending requests look up bookings directly instead of downloading them all. Faster database lookups for chat, Explore and saved trips. Old unused loading code removed."
 }
