@@ -1,7 +1,7 @@
 {
-  "versionName": "0.9.0",
-  "versionCode": 35,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.0/gomry-v0.9.0.apk",
-  "sha256": "6fb46e0fe98d7125ebb8a169cb8326ed0d0a8c45eade786aa28e483f644a8f92",
-  "notes": "Screens open instantly from the copy saved on the phone, refresh quietly in the background and still open offline. Faster launch: Home shows as soon as the animation ends. Profile photos are now stored as files instead of inside profiles."
+  "versionName": "0.9.1",
+  "versionCode": 36,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.1/gomry-v0.9.1.apk",
+  "sha256": "609eeafa8a3a2365d59610168ee3ebe2ad2c059cb63a8cec08244ee593e78027",
+  "notes": "Home, chat and the badges each load in a single request (Home was about 60, the chat list about 43). Fixes an open chat refreshing itself every few hundred milliseconds. Explore's search form opens on a fresh visit and folds after a search; a search from Home opens Explore on trips."
 }
