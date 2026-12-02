@@ -1,7 +1,7 @@
 {
-  "versionName": "0.9.2",
-  "versionCode": 37,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.2/gomry-v0.9.2.apk",
-  "sha256": "2d04884cd2312be04fdbbd09ace7a4b9f8e189e55f9e1fa3e0b12aad09424cc6",
-  "notes": "Explore, the Network tab, My connections, connection requests, Browse People and profiles each load in a single request. A pending connection request no longer shows as Direct on a profile."
+  "versionName": "0.9.3",
+  "versionCode": 38,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.3/gomry-v0.9.3.apk",
+  "sha256": "734845003d94fcc3055a577db1d446ce975928dffe20e7a6aa4eec8370274964",
+  "notes": "Every remaining screen loads in a single request: Trips, Parcels, bookings, booking detail, trip and parcel pages, the wallet. Saved trips are now stored with your account, so they follow you to another phone."
 }
