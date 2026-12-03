@@ -1,7 +1,7 @@
 {
-  "versionName": "0.9.5",
-  "versionCode": 40,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.5/gomry-v0.9.5.apk",
-  "sha256": "ae5c1d894d3097a431db1e1109c38378bf99e77811654befbcd4cf2f629c07f7",
-  "notes": "Much smaller app: 50 MB instead of 148 MB (pictures in WebP, unused pictures removed, emulator-only code left out). Faster updates and downloads."
+  "versionName": "0.9.6",
+  "versionCode": 41,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.6/gomry-v0.9.6.apk",
+  "sha256": "ff2240c4c7e5bb6283685d1dc3e5865b4bbb19030ccc636f930f2a26330f2b2f",
+  "notes": "Security fix (profiles read-only), car icons, review tags in your language, edit profile and parcel detail polish."
 }
