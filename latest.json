@@ -1,7 +1,7 @@
 {
-  "versionName": "0.9.6",
-  "versionCode": 41,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.6/gomry-v0.9.6.apk",
-  "sha256": "ff2240c4c7e5bb6283685d1dc3e5865b4bbb19030ccc636f930f2a26330f2b2f",
-  "notes": "Security fix (profiles read-only), car icons, review tags in your language, edit profile and parcel detail polish."
+  "versionName": "0.9.7",
+  "versionCode": 42,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.7/gomry-v0.9.7.apk",
+  "sha256": "2b695ec79f0394f7c73888ac145aa3e62a7daeb216e4564207e65bbd70302902",
+  "notes": "New default profile pictures: people without a photo get a drawn face in Gomry colours. The top bar shows your photo."
 }
