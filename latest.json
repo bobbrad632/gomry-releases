@@ -1,7 +1,7 @@
 {
-  "versionName": "0.9.7",
-  "versionCode": 42,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.7/gomry-v0.9.7.apk",
-  "sha256": "2b695ec79f0394f7c73888ac145aa3e62a7daeb216e4564207e65bbd70302902",
-  "notes": "New default profile pictures: people without a photo get a drawn face in Gomry colours. The top bar shows your photo."
+  "versionName": "0.9.8",
+  "versionCode": 43,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.8/gomry-v0.9.8.apk",
+  "sha256": "d2cde1c4ec93439cc61f6994c2a6297431a3e37a8bdad3200c07065822effe34",
+  "notes": "Profile faces: white background, heart eyes removed."
 }
