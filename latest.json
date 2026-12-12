@@ -1,7 +1,7 @@
 {
-  "versionName": "0.9.8",
-  "versionCode": 43,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.9.8/gomry-v0.9.8.apk",
-  "sha256": "d2cde1c4ec93439cc61f6994c2a6297431a3e37a8bdad3200c07065822effe34",
-  "notes": "Profile faces: white background, heart eyes removed."
+  "versionName": "0.10.0",
+  "versionCode": 44,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.0/gomry-v0.10.0.apk",
+  "sha256": "72345eb22dd7d8333384955d3c9f678c7990e87a3c79cf51f001d9a3761ffbc3",
+  "notes": "Faster booking flow (one booking page, far fewer server calls), traveler paid when the sender confirms receipt (automatic after 3 days), clearer notifications, and a full visual polish of trips, parcels and bookings."
 }
