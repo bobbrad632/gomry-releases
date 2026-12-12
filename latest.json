@@ -1,7 +1,7 @@
 {
-  "versionName": "0.10.1",
-  "versionCode": 45,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.1/gomry-v0.10.1.apk",
-  "sha256": "1651ad06794ec40c82642d0bbc0110f6fe62b37ef442ab785b99dbe903319e89",
-  "notes": "Lighter booking cards you can tap anywhere, a header picture that follows each booking step, trip and parcel pages with a summary card under the picture, owners see the bookings on their trips, a new Reviews screen, My Bookings in Settings, and many small fixes."
+  "versionName": "0.10.2",
+  "versionCode": 46,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.2/gomry-v0.10.2.apk",
+  "sha256": "867ffd5341520f720f5afec430cbe5410333b405be5f90811421eed522680e64",
+  "notes": "Reward cards for the big moments (welcome credits, getting paid, a parcel delivered, a first trip), consent at sign-in, and a shorter rules step at the end of sign-up."
 }
