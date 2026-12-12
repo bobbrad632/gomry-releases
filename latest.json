@@ -1,7 +1,7 @@
 {
-  "versionName": "0.10.0",
-  "versionCode": 44,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.0/gomry-v0.10.0.apk",
-  "sha256": "72345eb22dd7d8333384955d3c9f678c7990e87a3c79cf51f001d9a3761ffbc3",
-  "notes": "Faster booking flow (one booking page, far fewer server calls), traveler paid when the sender confirms receipt (automatic after 3 days), clearer notifications, and a full visual polish of trips, parcels and bookings."
+  "versionName": "0.10.1",
+  "versionCode": 45,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.1/gomry-v0.10.1.apk",
+  "sha256": "1651ad06794ec40c82642d0bbc0110f6fe62b37ef442ab785b99dbe903319e89",
+  "notes": "Lighter booking cards you can tap anywhere, a header picture that follows each booking step, trip and parcel pages with a summary card under the picture, owners see the bookings on their trips, a new Reviews screen, My Bookings in Settings, and many small fixes."
 }
