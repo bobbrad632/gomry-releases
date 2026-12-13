@@ -12,6 +12,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="628">
 <meta name="theme-color" content="#034F5A">
+<meta name="color-scheme" content="light">
 <link rel="icon" href="icon.png">
 <style>
 @font-face{font-family:"AlongSans";src:url("fonts/AlongSans-Bold.otf") format("opentype");font-weight:700;font-display:swap}
@@ -19,18 +20,15 @@
 @font-face{font-family:"Montserrat";src:url("fonts/Montserrat-Regular.otf") format("opentype");font-weight:400;font-display:swap}
 @font-face{font-family:"Montserrat";src:url("fonts/Montserrat-SemiBold.otf") format("opentype");font-weight:600;font-display:swap}
 :root{--teal:#034F5A;--sky:#5FBDF8;--bg:#FAFCFB;--ink:#073B42;--mut:#5F7480;--line:#E4ECEC;--soft:#E3F2FD;--card:#fff}
-@media (prefers-color-scheme: dark){:root{--bg:#0D1E21;--ink:#E4ECEC;--mut:#9FB8BE;--line:#21393D;--soft:#123940;--card:#132A2E}}
 *{box-sizing:border-box}
 html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif}
 .al{font-family:AlongSans,Montserrat,sans-serif;font-feature-settings:"liga" 0,"rlig" 0}
 .wrap{max-width:480px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
 .hero{position:relative;height:220px;overflow:hidden;background:linear-gradient(180deg,#EAF6FD,var(--bg))}
-@media (prefers-color-scheme: dark){.hero{background:linear-gradient(180deg,#123940,var(--bg))}}
 .hero img.art{position:absolute;right:-50px;top:0;height:220px;width:340px;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
 .brand{position:relative;display:flex;align-items:center;gap:8px;padding:20px 20px 0}
 .brand img{width:32px;height:32px;border-radius:9px}
 .brand b{font-size:24px;font-weight:800;color:var(--teal)}
-@media (prefers-color-scheme: dark){.brand b{color:var(--sky)}}
 .inviter{position:relative;display:none;align-items:center;gap:10px;margin:26px 20px 0;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 16px 4px 4px;width:max-content;max-width:calc(100% - 40px)}
 .inviter.on{display:flex}
 .inviter img,.inviter .ini{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}
@@ -40,7 +38,6 @@ h1{font-size:28px;line-height:1.15;margin:4px 0 0;text-wrap:balance}
 .points{list-style:none;margin:18px 0 22px;padding:0;display:flex;flex-direction:column;gap:14px}
 .points li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.4}
 .points .ic{width:36px;height:36px;border-radius:50%;background:var(--soft);color:var(--teal);display:flex;align-items:center;justify-content:center;flex:none}
-@media (prefers-color-scheme: dark){.points .ic{color:var(--sky)}}
 .points span{color:var(--mut)}
 .points b{color:var(--ink);font-weight:600}
 .btn{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;border-radius:16px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;font-size:16px}
@@ -51,7 +48,6 @@ h1{font-size:28px;line-height:1.15;margin:4px 0 0;text-wrap:balance}
 .code div{flex:1;font-size:13px;color:var(--mut)}
 .code strong{display:block;font-size:20px;letter-spacing:.06em;color:var(--ink);font-variant-numeric:tabular-nums}
 .copy{border:0;background:var(--soft);color:var(--teal);font:600 14px Montserrat,sans-serif;height:38px;padding:0 14px;border-radius:12px;cursor:pointer}
-@media (prefers-color-scheme: dark){.copy{color:var(--sky)}}
 .steps{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5}
 .steps ol{margin:6px 0 0;padding-left:20px;color:var(--mut)}
 .ios{font-size:13px;color:var(--mut);text-align:center;margin-top:16px}
