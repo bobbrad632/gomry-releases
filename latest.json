@@ -1,11 +1,11 @@
 {
-  "versionName": "0.10.5",
-  "versionCode": 49,
+  "versionName": "0.10.6",
+  "versionCode": 50,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.5/gomry-v0.10.5.apk",
-  "sha256": "6ddd4beb315a810334a6073af6687ffbe059e53dd52cbd59e422c00b43578c55",
-  "sizeBytes": 54578029,
-  "notes": "The Network tab has its picture header back, and you can look for people you know from your phone contacts again. Find parcels keeps its picture when there are no results, like Find trips.",
-  "notes_en": "The Network tab has its picture header back, and you can look for people you know from your phone contacts again. Find parcels keeps its picture when there are no results, like Find trips.",
-  "notes_fr": "L'onglet Réseau retrouve son illustration, et vous pouvez de nouveau retrouver vos proches depuis les contacts du téléphone. Trouver des colis garde son illustration quand il n'y a pas de résultat, comme Trouver des trajets."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.6/gomry-v0.10.6.apk",
+  "sha256": "7309ddfe0d5733b5e6260c3dcde434fd9a238720fdfe176c29daab22df0f1585",
+  "sizeBytes": 54905993,
+  "notes": "Route alerts: get notified when a trip or parcel is published on your route. Invite friends with your personal code. Block anyone from their profile.",
+  "notes_en": "Route alerts: get notified when a trip or parcel is published on your route. Invite friends with your personal code. Block anyone from their profile.",
+  "notes_fr": "Alertes de trajet : soyez prévenu quand un trajet ou un colis est publié sur votre route. Invitez vos proches avec votre code personnel. Bloquez n'importe qui depuis son profil."
 }
