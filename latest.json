@@ -1,11 +1,11 @@
 {
-  "versionName": "0.10.4",
-  "versionCode": 48,
+  "versionName": "0.10.5",
+  "versionCode": 49,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.4/gomry-v0.10.4.apk",
-  "sha256": "e20e7dfd5b244dcc019e607e44173b6af968226c2d9d59bd25f084ccc717103e",
-  "sizeBytes": 54577957,
-  "notes": "Smoother updates: the size is shown before downloading, a download already done is installed without downloading again, and a stuck download can be cancelled.",
-  "notes_en": "Smoother updates: the size is shown before downloading, a download already done is installed without downloading again, and a stuck download can be cancelled.",
-  "notes_fr": "Mises à jour plus simples : la taille est affichée avant le téléchargement, un fichier déjà téléchargé s'installe sans tout retélécharger, et un téléchargement bloqué peut être annulé."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.5/gomry-v0.10.5.apk",
+  "sha256": "6ddd4beb315a810334a6073af6687ffbe059e53dd52cbd59e422c00b43578c55",
+  "sizeBytes": 54578029,
+  "notes": "The Network tab has its picture header back, and you can look for people you know from your phone contacts again. Find parcels keeps its picture when there are no results, like Find trips.",
+  "notes_en": "The Network tab has its picture header back, and you can look for people you know from your phone contacts again. Find parcels keeps its picture when there are no results, like Find trips.",
+  "notes_fr": "L'onglet Réseau retrouve son illustration, et vous pouvez de nouveau retrouver vos proches depuis les contacts du téléphone. Trouver des colis garde son illustration quand il n'y a pas de résultat, comme Trouver des trajets."
 }
