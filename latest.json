@@ -1,7 +1,7 @@
 {
-  "versionName": "0.10.2",
-  "versionCode": 46,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.2/gomry-v0.10.2.apk",
-  "sha256": "867ffd5341520f720f5afec430cbe5410333b405be5f90811421eed522680e64",
-  "notes": "Reward cards for the big moments (welcome credits, getting paid, a parcel delivered, a first trip), consent at sign-in, and a shorter rules step at the end of sign-up."
+  "versionName": "0.10.3",
+  "versionCode": 47,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.3/gomry-v0.10.3.apk",
+  "sha256": "47658f3b2e609e2375e2c7232ad8ae4d1d9e7827aa25c962bb93c2b6d7e36bb9",
+  "notes": "New Network tab: your contacts, people you may know through them, and what your contacts are up to. Manage contacts: hide, remove or block. Connections now need both people's yes."
 }
