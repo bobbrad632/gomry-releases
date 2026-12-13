@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rejoignez Gomry</title>
+<meta name="description" content="Vos colis voyagent avec des gens de confiance, entre la France et l'Algérie.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rejoignez Gomry">
+<meta property="og:description" content="Vos colis voyagent avec des gens de confiance, entre la France et l'Algérie.">
+<meta property="og:image" content="https://bobbrad632.github.io/gomry-releases/invite/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="628">
+<meta name="theme-color" content="#034F5A">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:"AlongSans";src:url("fonts/AlongSans-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"AlongSans";src:url("fonts/AlongSans-ExtraBold.otf") format("opentype");font-weight:800;font-display:swap}
+@font-face{font-family:"Montserrat";src:url("fonts/Montserrat-Regular.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Montserrat";src:url("fonts/Montserrat-SemiBold.otf") format("opentype");font-weight:600;font-display:swap}
+:root{--teal:#034F5A;--sky:#5FBDF8;--bg:#FAFCFB;--ink:#073B42;--mut:#5F7480;--line:#E4ECEC;--soft:#E3F2FD;--card:#fff}
+@media (prefers-color-scheme: dark){:root{--bg:#0D1E21;--ink:#E4ECEC;--mut:#9FB8BE;--line:#21393D;--soft:#123940;--card:#132A2E}}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif}
+.al{font-family:AlongSans,Montserrat,sans-serif;font-feature-settings:"liga" 0,"rlig" 0}
+.wrap{max-width:480px;margin:0 auto;min-height:100vh;display:flex;flex-direction:column}
+.hero{position:relative;height:220px;overflow:hidden;background:linear-gradient(180deg,#EAF6FD,var(--bg))}
+@media (prefers-color-scheme: dark){.hero{background:linear-gradient(180deg,#123940,var(--bg))}}
+.hero img.art{position:absolute;right:-50px;top:0;height:220px;width:340px;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.brand{position:relative;display:flex;align-items:center;gap:8px;padding:20px 20px 0}
+.brand img{width:32px;height:32px;border-radius:9px}
+.brand b{font-size:24px;font-weight:800;color:var(--teal)}
+@media (prefers-color-scheme: dark){.brand b{color:var(--sky)}}
+.inviter{position:relative;display:none;align-items:center;gap:10px;margin:26px 20px 0;background:var(--card);border:1px solid var(--line);border-radius:999px;padding:4px 16px 4px 4px;width:max-content;max-width:calc(100% - 40px)}
+.inviter.on{display:flex}
+.inviter img,.inviter .ini{width:36px;height:36px;border-radius:50%;object-fit:cover;flex:none}
+.inviter .ini{background:var(--sky);color:#073B42;display:flex;align-items:center;justify-content:center;font-weight:600}
+main{padding:0 20px 32px;display:flex;flex-direction:column}
+h1{font-size:28px;line-height:1.15;margin:4px 0 0;text-wrap:balance}
+.points{list-style:none;margin:18px 0 22px;padding:0;display:flex;flex-direction:column;gap:14px}
+.points li{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.4}
+.points .ic{width:36px;height:36px;border-radius:50%;background:var(--soft);color:var(--teal);display:flex;align-items:center;justify-content:center;flex:none}
+@media (prefers-color-scheme: dark){.points .ic{color:var(--sky)}}
+.points span{color:var(--mut)}
+.points b{color:var(--ink);font-weight:600}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;height:54px;border-radius:16px;background:var(--teal);color:#fff;text-decoration:none;font-weight:600;font-size:16px}
+.btn:focus-visible,.copy:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.meta{font-size:12px;color:var(--mut);text-align:center;margin-top:8px;font-variant-numeric:tabular-nums}
+.code{display:none;margin-top:18px;border:1px dashed var(--teal);border-radius:16px;padding:14px;align-items:center;gap:12px}
+.code.on{display:flex}
+.code div{flex:1;font-size:13px;color:var(--mut)}
+.code strong{display:block;font-size:20px;letter-spacing:.06em;color:var(--ink);font-variant-numeric:tabular-nums}
+.copy{border:0;background:var(--soft);color:var(--teal);font:600 14px Montserrat,sans-serif;height:38px;padding:0 14px;border-radius:12px;cursor:pointer}
+@media (prefers-color-scheme: dark){.copy{color:var(--sky)}}
+.steps{margin-top:18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px;font-size:14px;line-height:1.5}
+.steps ol{margin:6px 0 0;padding-left:20px;color:var(--mut)}
+.ios{font-size:13px;color:var(--mut);text-align:center;margin-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <img class="art" src="network.webp" alt="">
+    <div class="brand"><img src="icon.png" alt=""><b class="al">Gomry</b></div>
+    <div class="inviter" id="inviter"><span id="avatar"></span><span id="inviterText"></span></div>
+  </div>
+  <main>
+    <h1 class="al" data-t="headline">Vos colis voyagent avec des gens de confiance</h1>
+    <ul class="points">
+      <li><span class="ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 19c1-3.3 3.6-5 6.5-5s5.5 1.7 6.5 5"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14c2.4.2 4.2 1.8 5 4.5"/></svg></span><p style="margin:0"><b data-t="p1t">Des voyageurs de votre entourage</b><br><span data-t="p1">Les trajets de vos proches passent en premier.</span></p></li>
+      <li><span class="ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M9 12h6M12 9v6"/></svg></span><p style="margin:0"><b data-t="p2t">Des crédits, pas d'argent</b><br><span data-t="p2">Portez un colis, gagnez de quoi en envoyer un.</span></p></li>
+      <li><span class="ic"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 7.5 12 3l9 4.5v9L12 21l-9-4.5zM3 7.5l9 4.5 9-4.5M12 12v9"/></svg></span><p style="margin:0"><b data-t="p3t">Suivi jusqu'à la livraison</b><br><span data-t="p3">Remise, voyage, arrivée : tout est confirmé.</span></p></li>
+    </ul>
+    <a class="btn" id="download" href="https://github.com/bobbrad632/gomry-releases/releases/latest">
+      <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+      <span data-t="download">Télécharger pour Android</span></a>
+    <div class="meta" id="meta" data-t="free">Gratuit</div>
+    <div class="code" id="codeBox">
+      <div><span data-t="codeLabel">Votre code d'invitation</span><strong id="code"></strong></div>
+      <button class="copy" type="button" id="copy" data-t="copy">Copier</button>
+    </div>
+    <div class="steps">
+      <b data-t="stepsTitle">Installer en 3 étapes</b>
+      <ol>
+        <li data-t="s1">Ouvrez le fichier téléchargé.</li>
+        <li data-t="s2">Android demande une autorisation : acceptez-la pour votre navigateur.</li>
+        <li id="s3" data-t="s3">Ouvrez Gomry et créez votre compte.</li>
+      </ol>
+    </div>
+    <p class="ios" data-t="ios">Sur iPhone ? Bientôt disponible.</p>
+  </main>
+</div>
+<script>
+(() => {
+  const SUPABASE = 'https://vjprhbwecmcimdukmxzt.supabase.co';
+  // The publishable key: public by design, read-only rules on the server.
+  const KEY = 'sb_publishable_fvQ4vLDwtdUPAOEk8jFbyw_L7s538hX';
+  const en = (navigator.language || '').toLowerCase().startsWith('en');
+  const T = en ? {
+    headline: 'Your parcels travel with people you trust',
+    p1t: 'Travelers from your own circle', p1: 'Trips by people you know come first.',
+    p2t: 'Credits, not money', p2: 'Carry a parcel, earn enough to send one.',
+    p3t: 'Tracked until delivery', p3: 'Handover, trip, arrival: everything is confirmed.',
+    download: 'Download for Android', free: 'Free', codeLabel: 'Your invite code', copy: 'Copy', copied: 'Copied',
+    stepsTitle: 'Install in 3 steps', s1: 'Open the downloaded file.',
+    s2: 'Android asks for a permission: allow it for your browser.',
+    s3: 'Open Gomry and create your account.',
+    s3code: name => `In Gomry, tap “I have an invite code” and paste it: you'll be connected to ${name}.`,
+    s3codeAnon: 'In Gomry, tap “I have an invite code” and paste it.',
+    invites: name => `${name} invites you`,
+    meta: (size, v) => `Free · ${size} MB · version ${v}`,
+    ios: 'On iPhone? Coming soon.',
+  } : {
+    copied: 'Copié',
+    s3code: name => `Dans Gomry, touchez « J'ai un code d'invitation » et collez-le : vous serez connecté·e à ${name}.`,
+    s3codeAnon: "Dans Gomry, touchez « J'ai un code d'invitation » et collez-le.",
+    invites: name => `${name} vous invite`,
+    meta: (size, v) => `Gratuit · ${size} Mo · version ${v}`,
+  };
+  if (en) {
+    document.documentElement.lang = 'en';
+    document.title = 'Join Gomry';
+    document.querySelectorAll('[data-t]').forEach(el => {
+      const v = T[el.dataset.t];
+      if (typeof v === 'string') el.textContent = v;
+    });
+  }
+
+  const code = (new URLSearchParams(location.search).get('c') || '')
+    .trim().toUpperCase().replace(/[^A-Z0-9-]/g, '').slice(0, 20);
+  let inviterName = null;
+
+  const copyCode = async () => {
+    try { await navigator.clipboard.writeText(code); return true; } catch { return false; }
+  };
+
+  if (code) {
+    document.getElementById('code').textContent = code;
+    document.getElementById('codeBox').classList.add('on');
+    document.getElementById('s3').textContent = T.s3codeAnon;
+    const btn = document.getElementById('copy');
+    btn.addEventListener('click', async () => {
+      if (await copyCode()) {
+        const label = btn.textContent;
+        btn.textContent = T.copied;
+        setTimeout(() => { btn.textContent = label; }, 1800);
+      }
+    });
+    // Copied on download too, ready to paste after installing.
+    document.getElementById('download').addEventListener('click', () => { copyCode(); });
+
+    fetch(`${SUPABASE}/rest/v1/rpc/invite_preview`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', apikey: KEY },
+      body: JSON.stringify({ p_code: code }),
+    }).then(r => r.ok ? r.json() : null).then(p => {
+      if (!p || !p.first_name) return;
+      inviterName = p.first_name;
+      const box = document.getElementById('inviter');
+      const av = document.getElementById('avatar');
+      if (p.avatar_url) {
+        const img = document.createElement('img');
+        img.src = p.avatar_url; img.alt = '';
+        av.replaceWith(img);
+      } else {
+        av.className = 'ini';
+        av.textContent = inviterName.charAt(0).toUpperCase();
+      }
+      const t = document.getElementById('inviterText');
+      t.textContent = T.invites(inviterName);
+      box.classList.add('on');
+      document.getElementById('s3').textContent = T.s3code(inviterName);
+    }).catch(() => {});
+  }
+
+  // Always the newest version, from the file the app's updater reads.
+  fetch('https://raw.githubusercontent.com/bobbrad632/gomry-releases/main/latest.json?t=' + Date.now())
+    .then(r => r.ok ? r.json() : null).then(m => {
+      if (!m) return;
+      document.getElementById('download').href = m.apkUrl;
+      if (m.sizeBytes) {
+        const mb = (m.sizeBytes / 1048576).toFixed(0);
+        document.getElementById('meta').textContent = T.meta(mb, m.versionName);
+      }
+    }).catch(() => {});
+})();
+</script>
+</body>
+</html>
