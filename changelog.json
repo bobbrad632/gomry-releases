@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "versionName": "0.10.7",
+      "versionCode": 51,
+      "date": "2026-12-14",
+      "notes_en": "A clearer Home: what needs you first, then two ways to start. Explore keeps your search at the top while you scroll, and any search can be saved, with a notification when something new matches. Settings now has What's new.",
+      "notes_fr": "Un accueil plus clair : ce qui vous attend d'abord, puis deux façons de commencer. Explorer garde votre recherche en haut quand vous faites défiler, et toute recherche peut être enregistrée, avec une notification quand quelque chose de nouveau correspond. Paramètres propose désormais les Nouveautés."
+    },
+    {
       "versionName": "0.10.6",
       "versionCode": 50,
       "date": "2026-12-13",
