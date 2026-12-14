@@ -1,0 +1,53 @@
+{
+  "versions": [
+    {
+      "versionName": "0.10.6",
+      "versionCode": 50,
+      "date": "2026-12-13",
+      "notes_en": "Route alerts: get notified when a trip or parcel is published on your route. Invite friends with your personal code. Block anyone from their profile.",
+      "notes_fr": "Alertes de trajet : soyez prévenu quand un trajet ou un colis est publié sur votre route. Invitez vos proches avec votre code personnel. Bloquez n'importe qui depuis son profil."
+    },
+    {
+      "versionName": "0.10.5",
+      "versionCode": 49,
+      "date": "2026-12-13",
+      "notes_en": "The Network tab has its picture header back, and you can look for people you know from your phone contacts again. Find parcels keeps its picture when there are no results.",
+      "notes_fr": "L'onglet Réseau retrouve son illustration, et vous pouvez de nouveau retrouver vos proches depuis les contacts du téléphone. Trouver des colis garde son illustration quand il n'y a pas de résultat."
+    },
+    {
+      "versionName": "0.10.4",
+      "versionCode": 48,
+      "date": "2026-12-13",
+      "notes_en": "Smoother updates: the size is shown before downloading, a download already done is installed without downloading again, and a stuck download can be cancelled.",
+      "notes_fr": "Mises à jour plus simples : la taille est affichée avant le téléchargement, un fichier déjà téléchargé s'installe sans tout retélécharger, et un téléchargement bloqué peut être annulé."
+    },
+    {
+      "versionName": "0.10.3",
+      "versionCode": 47,
+      "date": "2026-12-13",
+      "notes_en": "New Network tab: your contacts, people you may know through them, and what your contacts are up to. Manage contacts: hide, remove or block. Connections now need both people's yes.",
+      "notes_fr": "Nouvel onglet Réseau : vos contacts, les personnes que vous connaissez peut-être grâce à eux, et ce que font vos contacts. Gérez vos contacts : masquer, retirer ou bloquer. Une connexion demande désormais l'accord des deux personnes."
+    },
+    {
+      "versionName": "0.10.2",
+      "versionCode": 46,
+      "date": "2026-12-12",
+      "notes_en": "Reward cards for the big moments (welcome credits, getting paid, a parcel delivered, a first trip), consent at sign-in, and a shorter rules step at the end of sign-up.",
+      "notes_fr": "Des cartes pour les grands moments (crédits de bienvenue, paiement reçu, colis livré, premier trajet), l'accord des conditions à la connexion, et une étape des règles plus courte à l'inscription."
+    },
+    {
+      "versionName": "0.10.1",
+      "versionCode": 45,
+      "date": "2026-12-12",
+      "notes_en": "Lighter booking cards you can tap anywhere, a header picture that follows each booking step, a summary card on trip and parcel pages, a new Reviews screen, My bookings in Settings, and many small fixes.",
+      "notes_fr": "Des cartes de réservation plus légères, une illustration qui suit chaque étape, une carte résumé sur les pages trajet et colis, un nouvel écran Avis, Mes réservations dans Paramètres, et de nombreuses petites corrections."
+    },
+    {
+      "versionName": "0.10.0",
+      "versionCode": 44,
+      "date": "2026-12-12",
+      "notes_en": "Faster booking flow (one booking page, far fewer server calls), traveler paid when the sender confirms receipt (automatic after 3 days), clearer notifications, and a full visual polish of trips, parcels and bookings.",
+      "notes_fr": "Réservation plus rapide (une seule page, beaucoup moins d'appels au serveur), le voyageur est payé quand l'expéditeur confirme la réception (automatique après 3 jours), des notifications plus claires, et un nouveau soin visuel des trajets, colis et réservations."
+    }
+  ]
+}
