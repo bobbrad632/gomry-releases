@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "versionName": "0.10.8",
+      "versionCode": 52,
+      "date": "2026-12-14",
+      "notes_en": "Filters stay at the top while you scroll, in Notifications, My bookings, Chats, Reviews and Your contacts. Explore's search bar has an edit icon, and Home's two buttons match.",
+      "notes_fr": "Les filtres restent en haut quand vous faites défiler, dans Notifications, Mes réservations, Messages, Avis et Vos contacts. La barre de recherche d'Explorer a une icône de modification, et les deux boutons de l'accueil sont assortis."
+    },
+    {
       "versionName": "0.10.7",
       "versionCode": 51,
       "date": "2026-12-14",

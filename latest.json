@@ -1,11 +1,11 @@
 {
-  "versionName": "0.10.7",
-  "versionCode": 51,
+  "versionName": "0.10.8",
+  "versionCode": 52,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.7/gomry-v0.10.7.apk",
-  "sha256": "8607fce9365f2360ea6eb9e9010918f7450c4cc37dbb8933f146ba0d7f41b57f",
-  "sizeBytes": 54807761,
-  "notes": "A clearer Home: what needs you first, then two ways to start. Explore keeps your search at the top while you scroll, and any search can be saved, with a notification when something new matches. Settings now has What's new.",
-  "notes_en": "A clearer Home: what needs you first, then two ways to start. Explore keeps your search at the top while you scroll, and any search can be saved, with a notification when something new matches. Settings now has What's new.",
-  "notes_fr": "Un accueil plus clair : ce qui vous attend d'abord, puis deux façons de commencer. Explorer garde votre recherche en haut quand vous faites défiler, et toute recherche peut être enregistrée, avec une notification quand quelque chose de nouveau correspond. Paramètres propose désormais les Nouveautés."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.8/gomry-v0.10.8.apk",
+  "sha256": "880e49d322b239c98b89145607d582c7defb33ae1c1d837fc5c2ec73df4827eb",
+  "sizeBytes": 54824145,
+  "notes": "Filters stay at the top while you scroll, in Notifications, My bookings, Chats, Reviews and Your contacts. Explore's search bar has an edit icon, and Home's two buttons match.",
+  "notes_en": "Filters stay at the top while you scroll, in Notifications, My bookings, Chats, Reviews and Your contacts. Explore's search bar has an edit icon, and Home's two buttons match.",
+  "notes_fr": "Les filtres restent en haut quand vous faites défiler, dans Notifications, Mes réservations, Messages, Avis et Vos contacts. La barre de recherche d'Explorer a une icône de modification, et les deux boutons de l'accueil sont assortis."
 }
