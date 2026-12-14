@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "versionName": "0.10.9",
+      "versionCode": 53,
+      "date": "2026-12-14",
+      "notes_en": "New feedback button in the top bar: tell us what doesn't work or share an idea, with a screenshot of the screen you're on, then follow it in Settings → My feedback. A calmer top bar.",
+      "notes_fr": "Nouveau bouton d'avis dans la barre du haut : signalez ce qui ne marche pas ou partagez une idée, avec une capture de l'écran où vous êtes, puis suivez-le dans Paramètres → Mes retours. Une barre du haut plus sobre."
+    },
+    {
       "versionName": "0.10.8",
       "versionCode": 52,
       "date": "2026-12-14",

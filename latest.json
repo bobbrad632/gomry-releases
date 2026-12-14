@@ -1,11 +1,11 @@
 {
-  "versionName": "0.10.8",
-  "versionCode": 52,
+  "versionName": "0.10.9",
+  "versionCode": 53,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.8/gomry-v0.10.8.apk",
-  "sha256": "880e49d322b239c98b89145607d582c7defb33ae1c1d837fc5c2ec73df4827eb",
-  "sizeBytes": 54824145,
-  "notes": "Filters stay at the top while you scroll, in Notifications, My bookings, Chats, Reviews and Your contacts. Explore's search bar has an edit icon, and Home's two buttons match.",
-  "notes_en": "Filters stay at the top while you scroll, in Notifications, My bookings, Chats, Reviews and Your contacts. Explore's search bar has an edit icon, and Home's two buttons match.",
-  "notes_fr": "Les filtres restent en haut quand vous faites défiler, dans Notifications, Mes réservations, Messages, Avis et Vos contacts. La barre de recherche d'Explorer a une icône de modification, et les deux boutons de l'accueil sont assortis."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.9/gomry-v0.10.9.apk",
+  "sha256": "edb956682e7032a380ee35175231623aa7eedac5b5147943bc99d8c8039f8503",
+  "sizeBytes": 54906501,
+  "notes": "New feedback button in the top bar: tell us what doesn't work or share an idea, with a screenshot of the screen you're on, then follow it in Settings → My feedback. A calmer top bar.",
+  "notes_en": "New feedback button in the top bar: tell us what doesn't work or share an idea, with a screenshot of the screen you're on, then follow it in Settings → My feedback. A calmer top bar.",
+  "notes_fr": "Nouveau bouton d'avis dans la barre du haut : signalez ce qui ne marche pas ou partagez une idée, avec une capture de l'écran où vous êtes, puis suivez-le dans Paramètres → Mes retours. Une barre du haut plus sobre."
 }
