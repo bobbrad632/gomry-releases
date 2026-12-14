@@ -1,11 +1,11 @@
 {
-  "versionName": "0.10.9",
-  "versionCode": 53,
+  "versionName": "0.10.10",
+  "versionCode": 54,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.9/gomry-v0.10.9.apk",
-  "sha256": "edb956682e7032a380ee35175231623aa7eedac5b5147943bc99d8c8039f8503",
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.10/gomry-v0.10.10.apk",
+  "sha256": "fdf3e7a90ce2b3c340e176cb08b024d487fdc1c55a88b5f5336bb8922943a41b",
   "sizeBytes": 54906501,
-  "notes": "New feedback button in the top bar: tell us what doesn't work or share an idea, with a screenshot of the screen you're on, then follow it in Settings → My feedback. A calmer top bar.",
-  "notes_en": "New feedback button in the top bar: tell us what doesn't work or share an idea, with a screenshot of the screen you're on, then follow it in Settings → My feedback. A calmer top bar.",
-  "notes_fr": "Nouveau bouton d'avis dans la barre du haut : signalez ce qui ne marche pas ou partagez une idée, avec une capture de l'écran où vous êtes, puis suivez-le dans Paramètres → Mes retours. Une barre du haut plus sobre."
+  "notes": "Profiles now show your friends in common and say whose friend someone is. No more \"New\" in place of a rating: it only appears once someone is rated.",
+  "notes_en": "Profiles now show your friends in common and say whose friend someone is. No more \"New\" in place of a rating: it only appears once someone is rated.",
+  "notes_fr": "Les profils montrent vos amis en commun et disent de qui la personne est l'ami. Plus de « Nouveau » à la place d'une note : elle n'apparaît qu'une fois la personne notée."
 }

@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "versionName": "0.10.10",
+      "versionCode": 54,
+      "date": "2026-12-14",
+      "notes_en": "Profiles now show your friends in common and say whose friend someone is. No more \"New\" in place of a rating: it only appears once someone is rated.",
+      "notes_fr": "Les profils montrent vos amis en commun et disent de qui la personne est l'ami. Plus de « Nouveau » à la place d'une note : elle n'apparaît qu'une fois la personne notée."
+    },
+    {
       "versionName": "0.10.9",
       "versionCode": 53,
       "date": "2026-12-14",
