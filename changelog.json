@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "versionName": "0.10.11",
+      "versionCode": 55,
+      "date": "2026-12-16",
+      "notes_en": "Edit your routes and bio, and the bio now shows on your profile. Your photo is saved when you tap Save. Settings are clearer, log out asks first, and on Home press back twice to exit.",
+      "notes_fr": "Modifiez vos trajets et votre bio, qui s'affiche maintenant sur votre profil. La photo est enregistrée quand vous appuyez sur Enregistrer. Les réglages sont plus clairs, la déconnexion demande confirmation, et sur l'accueil il faut appuyer deux fois sur retour pour quitter."
+    },
+    {
       "versionName": "0.10.10",
       "versionCode": 54,
       "date": "2026-12-14",

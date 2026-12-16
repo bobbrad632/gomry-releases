@@ -1,11 +1,11 @@
 {
-  "versionName": "0.10.10",
-  "versionCode": 54,
+  "versionName": "0.10.11",
+  "versionCode": 55,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.10/gomry-v0.10.10.apk",
-  "sha256": "fdf3e7a90ce2b3c340e176cb08b024d487fdc1c55a88b5f5336bb8922943a41b",
-  "sizeBytes": 54906501,
-  "notes": "Profiles now show your friends in common and say whose friend someone is. No more \"New\" in place of a rating: it only appears once someone is rated.",
-  "notes_en": "Profiles now show your friends in common and say whose friend someone is. No more \"New\" in place of a rating: it only appears once someone is rated.",
-  "notes_fr": "Les profils montrent vos amis en commun et disent de qui la personne est l'ami. Plus de « Nouveau » à la place d'une note : elle n'apparaît qu'une fois la personne notée."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.11/gomry-v0.10.11.apk",
+  "sha256": "a2a44ad4d5b300c3a3752da666c0dcb71bcf6e9bef53e6c609ce290bf25204b0",
+  "sizeBytes": 54939217,
+  "notes": "Edit your routes and bio, and the bio now shows on your profile. Your photo is saved when you tap Save. Settings are clearer, log out asks first, and on Home press back twice to exit.",
+  "notes_en": "Edit your routes and bio, and the bio now shows on your profile. Your photo is saved when you tap Save. Settings are clearer, log out asks first, and on Home press back twice to exit.",
+  "notes_fr": "Modifiez vos trajets et votre bio, qui s'affiche maintenant sur votre profil. La photo est enregistrée quand vous appuyez sur Enregistrer. Les réglages sont plus clairs, la déconnexion demande confirmation, et sur l'accueil il faut appuyer deux fois sur retour pour quitter."
 }
