@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "versionName": "0.10.12",
+      "versionCode": 56,
+      "date": "2026-12-16",
+      "notes_en": "Clearer booking page: one step bar shows where things stand, each step says what to do, and the sender sees when receipt confirms itself. My bookings is split into In progress and Finished, with a Rate button. Settings has one feedback row.",
+      "notes_fr": "Page de réservation plus claire : une seule barre d'étapes montre où vous en êtes, chaque étape dit quoi faire, et l'expéditeur voit quand la réception se confirme d'elle-même. Mes réservations est séparé en En cours et Terminées, avec un bouton Noter. Les réglages n'ont plus qu'une ligne pour vos retours."
+    },
+    {
       "versionName": "0.10.11",
       "versionCode": 55,
       "date": "2026-12-16",
