@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité · Gomry</title>
+<meta name="theme-color" content="#034F5A">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="../invite/icon.png">
+<style>@font-face{font-family:"AlongSans";src:url("../fonts/AlongSans-Bold.otf") format("opentype");font-weight:700;font-display:swap}
+@font-face{font-family:"Montserrat";src:url("../fonts/Montserrat-Regular.otf") format("opentype");font-weight:400;font-display:swap}
+@font-face{font-family:"Montserrat";src:url("../fonts/Montserrat-SemiBold.otf") format("opentype");font-weight:600;font-display:swap}
+:root{--teal:#034F5A;--bg:#FAFCFB;--ink:#073B42;--mut:#5F7480;--line:#E4ECEC;--soft:#EAF6FD}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif;line-height:1.6;font-size:16px}
+.al{font-family:AlongSans,Montserrat,sans-serif;font-feature-settings:"liga" 0,"rlig" 0}
+.wrap{max-width:680px;margin:0 auto;padding:20px 20px 64px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--teal)}
+.brand img{width:30px;height:30px;border-radius:8px}
+.brand b{font-size:22px;font-weight:700}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:#fff}
+.lang button{border:0;background:none;font:600 13px Montserrat,sans-serif;color:var(--mut);padding:6px 14px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--teal);color:#fff}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin:24px 0 8px}
+nav a{font-size:13px;font-weight:600;color:var(--teal);text-decoration:none;border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px}
+nav a[aria-current=page]{background:var(--teal);border-color:var(--teal);color:#fff}
+h1{font-size:30px;line-height:1.2;margin:20px 0 4px;text-wrap:balance;color:var(--teal)}
+.ver{color:var(--mut);font-size:14px;margin:0 0 20px}
+.note{background:var(--soft);border-radius:14px;padding:12px 16px;font-size:14px;color:var(--ink);margin:16px 0 8px}
+h2{font-size:17px;font-weight:600;margin:28px 0 6px}
+p{margin:0 0 12px;max-width:65ch}
+a{color:var(--teal)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+[lang]:not(html)[hidden]{display:none}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);font-size:13px;color:var(--mut)}</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="brand" href="../privacy/"><img src="../invite/icon.png" alt=""><b class="al">Gomry</b></a>
+<div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true">FR</button><button data-l="en" aria-pressed="false">EN</button></div></header>
+<section lang="fr">
+<nav aria-label="Documents"><a data-p="../privacy/" href="../privacy/?lang=fr" aria-current="page">Confidentialité</a><a data-p="../terms/" href="../terms/?lang=fr">Conditions</a><a data-p="../delete-account/" href="../delete-account/?lang=fr">Suppression du compte</a></nav>
+<h1 class="al">Politique de confidentialité</h1>
+<div class="note">Bêta : conditions provisoires. Ces textes sont une version de travail pour la bêta privée et n&#x27;ont pas encore été relus par un juriste. Ils seront remplacés par des versions relues avant l&#x27;ouverture de Gomry au public, et vous serez invité à les accepter de nouveau.</div>
+<p class="ver">Version beta-2026-11</p>
+<h2>1. Responsable du traitement</h2>
+<p>Gomry, éditeur de cette application, est responsable du traitement des données personnelles décrites ci-dessous. Contact : <a href="mailto:gomry.app@gmail.com">gomry.app@gmail.com</a></p>
+<h2>2. Données collectées</h2>
+<p>Compte : numéro de téléphone, nom affiché, ville, et éventuellement une photo et une présentation.<br>Activité : les trajets, colis, demandes, réservations, crédits, évaluations et signalements que vous créez.<br>Réseau : les connexions que vous établissez et, si vous l’activez, les correspondances issues de vos contacts.<br>Messages : le contenu des conversations rattachées à une réservation.<br>Données techniques : un jeton de notification pour votre appareil, la version de l’application et des événements de diagnostic de base.</p>
+<h2>3. Finalités et bases légales</h2>
+<p>Fournir le service et l’accord que vous demandez — exécution d’un contrat, article 6(1)(b) du RGPD.<br>Assurer la sécurité de la communauté, prévenir les abus et traiter les signalements — notre intérêt légitime, article 6(1)(f).<br>Synchronisation des contacts et notifications — votre consentement, article 6(1)(a), que vous pouvez retirer à tout moment dans les Réglages.</p>
+<h2>4. Synchronisation des contacts</h2>
+<p>Si vous l’activez, les numéros de votre carnet d’adresses sont transformés en empreintes irréversibles sur votre appareil, et seules ces empreintes sont transmises. Nous ne recevons jamais les numéros de vos contacts et ne les conservons pas. Les contacts qui ne sont pas sur Gomry ne peuvent pas être identifiés par nous.</p>
+<h2>5. Autres intervenants</h2>
+<p>Supabase (hébergement et base de données, région UE), Twilio (envoi des codes de vérification), Google Firebase (notifications) et GitHub (les avis et signalements envoyés depuis l’app, conservés dans un projet privé). Ils agissent sur nos instructions. Lorsque des données sont traitées hors de l’Union européenne, elles le sont dans le cadre des clauses contractuelles types de la Commission européenne.</p>
+<h2>6. Ce qui n’est jamais public</h2>
+<p>Votre numéro de téléphone n’est jamais montré aux autres membres. Les détails de rendez-vous et le contenu des messages ne sont visibles que par les personnes concernées par la réservation.</p>
+<h2>7. Durées de conservation</h2>
+<p>Les données de compte sont conservées tant que votre compte existe, puis jusqu’à 12 mois lorsque cela est nécessaire à la sécurité et à la tenue des registres. Les réservations et les messages suivent la même durée. Les événements de diagnostic sont conservés 90 jours.</p>
+<h2>8. Vos droits</h2>
+<p>Vous pouvez demander l’accès, la rectification, l’effacement, la limitation ou la portabilité de vos données, et vous opposer aux traitements fondés sur notre intérêt légitime. Écrivez à <a href="mailto:gomry.app@gmail.com">gomry.app@gmail.com</a>. Vous pouvez également saisir la CNIL, autorité de contrôle française, sur <a href="https://www.cnil.fr">www.cnil.fr</a>.</p>
+<h2>9. Absence de décision automatisée</h2>
+<p>Nous ne prenons aucune décision vous concernant sur le seul fondement d’un traitement automatisé.</p>
+</section><section lang="en" hidden>
+<nav aria-label="Documents"><a data-p="../privacy/" href="../privacy/?lang=en" aria-current="page">Privacy</a><a data-p="../terms/" href="../terms/?lang=en">Terms</a><a data-p="../delete-account/" href="../delete-account/?lang=en">Account deletion</a></nav>
+<h1 class="al">Privacy Policy</h1>
+<div class="note">Beta: draft terms. These texts are a working draft for the private beta and have not yet been reviewed by a lawyer. They will be replaced by reviewed versions before Gomry opens to the public, and you will be asked to accept them again.</div>
+<p class="ver">Version beta-2026-11</p>
+<h2>1. Who is responsible</h2>
+<p>Gomry, the publisher of this application, is the data controller for the personal data described below. Contact: <a href="mailto:gomry.app@gmail.com">gomry.app@gmail.com</a></p>
+<h2>2. What we collect</h2>
+<p>Account: phone number, display name, city, and an optional photo and bio.<br>Activity: the trips, parcels, requests, bookings, credits, ratings and reports you create.<br>Network: the connections you make, and contact matches if you choose to sync contacts.<br>Messages: the content of conversations attached to a booking.<br>Technical: a notification token for your device, the app version, and basic diagnostic events.</p>
+<h2>3. Why, and on what legal basis</h2>
+<p>To run the service and the arrangement you ask for — performance of a contract, Article 6(1)(b) GDPR.<br>To keep the community safe, prevent abuse and handle reports — our legitimate interest, Article 6(1)(f).<br>Contact sync and push notifications — your consent, Article 6(1)(a), which you can withdraw at any time in Settings.</p>
+<h2>4. Contact sync</h2>
+<p>If you turn it on, the phone numbers in your address book are turned into irreversible fingerprints on your device, and only those fingerprints are sent. We never receive your contacts’ phone numbers and we do not store them. Contacts who are not on Gomry cannot be identified by us.</p>
+<h2>5. Who else processes your data</h2>
+<p>Supabase (hosting and database, EU region), Twilio (sending verification codes), Google Firebase (push notifications) and GitHub (the feedback and reports you send from the app, kept in a private project). They act on our instructions. Where data is processed outside the EU, it is covered by the European Commission’s standard contractual clauses.</p>
+<h2>6. What is never public</h2>
+<p>Your phone number is never shown to other members. Meeting details and message content are visible only to the people involved in that booking.</p>
+<h2>7. How long we keep it</h2>
+<p>Account data is kept while your account exists, and for up to 12 months afterwards where that is needed for safety and record-keeping. Booking records and messages are kept for the same period. Diagnostic events are kept for 90 days.</p>
+<h2>8. Your rights</h2>
+<p>You may ask for access, correction, deletion, restriction or portability of your data, and you may object to processing based on our legitimate interest. Write to <a href="mailto:gomry.app@gmail.com">gomry.app@gmail.com</a>. You can also complain to the CNIL, the French supervisory authority, at <a href="https://www.cnil.fr">www.cnil.fr</a>.</p>
+<h2>9. No automated decisions</h2>
+<p>We do not take decisions about you by purely automated means.</p>
+</section>
+<footer>Gomry · <a href="mailto:gomry.app@gmail.com">gomry.app@gmail.com</a></footer>
+</div>
+<script>(function(){var q=new URLSearchParams(location.search).get('lang');var l=q||((navigator.language||'fr').toLowerCase().startsWith('fr')?'fr':'en');
+function set(l){document.documentElement.lang=l;document.querySelectorAll('section[lang]').forEach(function(s){s.hidden=s.lang!==l});
+document.querySelectorAll('.lang button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.l===l)});
+document.querySelectorAll('nav a').forEach(function(a){a.href=a.dataset.p+'?lang='+l});document.title=document.querySelector('section[lang='+l+'] h1').textContent+' · Gomry';}
+document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){set(b.dataset.l);history.replaceState(null,'','?lang='+b.dataset.l)}});set(l==='en'?'en':'fr');})();</script>
+</body>
+</html>
