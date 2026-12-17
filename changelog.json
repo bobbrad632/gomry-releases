@@ -1,6 +1,13 @@
 {
   "versions": [
     {
+      "versionName": "0.10.13",
+      "versionCode": 57,
+      "date": "2026-12-17",
+      "notes_en": "Smoother sign-up: the code screen can always go back to change the number, digits land without a tap, you can add a photo on the profile step, and notifications are asked for even if you skip the intro. Parcels past their date say so, with a button to change the date, and Home no longer suggests trips for them.",
+      "notes_fr": "Inscription plus fluide : l'écran du code permet toujours de revenir changer le numéro, les chiffres s'inscrivent sans toucher la case, vous pouvez ajouter une photo à l'étape du profil, et les notifications sont proposées même si vous passez l'introduction. Les colis dont la date est passée l'indiquent, avec un bouton pour changer la date, et l'accueil ne leur propose plus de trajets."
+    },
+    {
       "versionName": "0.10.12",
       "versionCode": 56,
       "date": "2026-12-16",

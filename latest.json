@@ -1,11 +1,11 @@
 {
-  "versionName": "0.10.12",
-  "versionCode": 56,
+  "versionName": "0.10.13",
+  "versionCode": 57,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.12/gomry-v0.10.12.apk",
-  "sha256": "f6a56f076173e75d47b288dea8509141960cfe5e4f2e734664027330af935120",
-  "sizeBytes": 54939217,
-  "notes": "Clearer booking page: one step bar shows where things stand, each step says what to do, and the sender sees when receipt confirms itself. My bookings is split into In progress and Finished, with a Rate button. Settings has one feedback row.",
-  "notes_en": "Clearer booking page: one step bar shows where things stand, each step says what to do, and the sender sees when receipt confirms itself. My bookings is split into In progress and Finished, with a Rate button. Settings has one feedback row.",
-  "notes_fr": "Page de réservation plus claire : une seule barre d'étapes montre où vous en êtes, chaque étape dit quoi faire, et l'expéditeur voit quand la réception se confirme d'elle-même. Mes réservations est séparé en En cours et Terminées, avec un bouton Noter. Les réglages n'ont plus qu'une ligne pour vos retours."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/v0.10.13/gomry-v0.10.13.apk",
+  "sha256": "7abbaaaffeeadc4706c7e2690fbd0d633c34b6ab017faf16aafcfc9e8c54fbbe",
+  "sizeBytes": 54955669,
+  "notes": "Smoother sign-up: the code screen can always go back to change the number, digits land without a tap, you can add a photo on the profile step, and notifications are asked for even if you skip the intro. Parcels past their date say so, with a button to change the date, and Home no longer suggests trips for them.",
+  "notes_en": "Smoother sign-up: the code screen can always go back to change the number, digits land without a tap, you can add a photo on the profile step, and notifications are asked for even if you skip the intro. Parcels past their date say so, with a button to change the date, and Home no longer suggests trips for them.",
+  "notes_fr": "Inscription plus fluide : l'écran du code permet toujours de revenir changer le numéro, les chiffres s'inscrivent sans toucher la case, vous pouvez ajouter une photo à l'étape du profil, et les notifications sont proposées même si vous passez l'introduction. Les colis dont la date est passée l'indiquent, avec un bouton pour changer la date, et l'accueil ne leur propose plus de trajets."
 }
