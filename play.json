@@ -1,0 +1,4 @@
+{
+  "minVersionCode": 0,
+  "note": "Google Play app: versions below minVersionCode get Google's full-screen update. Raise only when old versions really break."
+}
