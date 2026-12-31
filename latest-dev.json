@@ -1,11 +1,11 @@
 {
-  "versionName": "0.11.0",
-  "versionCode": 3681617,
+  "versionName": "0.12.0",
+  "versionCode": 3681697,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.11.0-3681617/gomry-dev-0.11.0-3681617.apk",
-  "sha256": "1a00b3a44643392c9bf0ced5c78f3478749cc251ed1c44cb9f28dc70a444ea2f",
-  "sizeBytes": 51491983,
-  "notes": "Test build: Settings, Gomry team: show or hide test accounts.",
-  "notes_en": "Test build: Settings, Gomry team: show or hide test accounts.",
-  "notes_fr": "Version de test : Réglages, Équipe Gomry : afficher ou masquer les comptes de test."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3681697/gomry-dev-0.12.0-3681697.apk",
+  "sha256": "8e4254f29ef5efd9f387ad384a7851ed25d7c3560c26533c3847fa363e5886f4",
+  "sizeBytes": 51557559,
+  "notes": "Test build: animated booking page, reward cards, Home and empty screens, the dove telling your network after a post, and a new pull to refresh. Long names fit in the booking button.",
+  "notes_en": "Test build: animated booking page, reward cards, Home and empty screens, the dove telling your network after a post, and a new pull to refresh. Long names fit in the booking button.",
+  "notes_fr": "Version de test : page de réservation, cartes de récompense, accueil et écrans vides animés, la colombe qui prévient votre réseau après une publication, et une nouvelle actualisation. Les noms longs tiennent dans le bouton de réservation."
 }
