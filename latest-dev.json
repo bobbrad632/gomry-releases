@@ -1,0 +1,11 @@
+{
+  "versionName": "0.11.0",
+  "versionCode": 3681529,
+  "minVersionCode": 0,
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.11.0-3681529/gomry-dev-0.11.0-3681529.apk",
+  "sha256": "58bf14d49c16c10cbb14ce8d014655b1a95411b306ff7bcd7d624c1fc092b19e",
+  "sizeBytes": 51621249,
+  "notes": "Test build: the \"How it works\" animation, network notifications, the return trip offer, the travel question on Home, and reminders.",
+  "notes_en": "Test build: the \"How it works\" animation, network notifications, the return trip offer, the travel question on Home, and reminders.",
+  "notes_fr": "Version de test : l'animation « Comment ça marche », les notifications du réseau, le trajet retour, la question de voyage sur l'accueil et les rappels."
+}
