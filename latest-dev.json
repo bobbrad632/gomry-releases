@@ -1,11 +1,11 @@
 {
   "versionName": "0.11.0",
-  "versionCode": 3681529,
+  "versionCode": 3681562,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.11.0-3681529/gomry-dev-0.11.0-3681529.apk",
-  "sha256": "58bf14d49c16c10cbb14ce8d014655b1a95411b306ff7bcd7d624c1fc092b19e",
-  "sizeBytes": 51621249,
-  "notes": "Test build: the \"How it works\" animation, network notifications, the return trip offer, the travel question on Home, and reminders.",
-  "notes_en": "Test build: the \"How it works\" animation, network notifications, the return trip offer, the travel question on Home, and reminders.",
-  "notes_fr": "Version de test : l'animation « Comment ça marche », les notifications du réseau, le trajet retour, la question de voyage sur l'accueil et les rappels."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.11.0-3681562/gomry-dev-0.11.0-3681562.apk",
+  "sha256": "f4c4ec6e8e7a0b8c4f33dae7b5d89858c6499bd6cdff49bd30079b59f3e0fe16",
+  "sizeBytes": 51491887,
+  "notes": "Test build: new fully animated intro, one landscape from Paris to Algiers.",
+  "notes_en": "Test build: new fully animated intro, one landscape from Paris to Algiers.",
+  "notes_fr": "Version de test : nouvelle introduction entièrement animée, un seul paysage de Paris à Alger."
 }
