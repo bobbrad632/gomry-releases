@@ -1,11 +1,11 @@
 {
-  "versionName": "0.12.0",
-  "versionCode": 3682863,
+  "versionName": "0.13.0",
+  "versionCode": 3683031,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3682863/gomry-dev-0.12.0-3682863.apk",
-  "sha256": "4a26d454d15917e9bf69dd809f35d4445dd2e1cb1eb7b8a9a39ae33316710f3c",
-  "sizeBytes": 51737783,
-  "notes": "Test build: a reminder when connection requests are left waiting. Once you ask someone to connect, every page shows it at once. Closest people first, and the new animations.",
-  "notes_en": "Test build: a reminder when connection requests are left waiting. Once you ask someone to connect, every page shows it at once. Closest people first, and the new animations.",
-  "notes_fr": "Version de test : un rappel quand des demandes de connexion restent sans réponse. Une fois une personne ajoutée, toutes les pages l'affichent aussitôt. Les personnes les plus proches d'abord, et les nouvelles animations."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.13.0-3683031/gomry-dev-0.13.0-3683031.apk",
+  "sha256": "800e5b66b56a67983fadea61eed4da7e976e97170fff0216625ded10e4b4efa5",
+  "sizeBytes": 51868983,
+  "notes": "Test build: everything in 0.13.0, plus a new page in Settings for the admin.",
+  "notes_en": "Test build: everything in 0.13.0, plus a new page in Settings for the admin.",
+  "notes_fr": "Version de test : tout le contenu de la 0.13.0, plus une nouvelle page dans les Réglages pour l'admin."
 }
