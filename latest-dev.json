@@ -1,11 +1,11 @@
 {
   "versionName": "0.12.0",
-  "versionCode": 3682818,
+  "versionCode": 3682843,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3682818/gomry-dev-0.12.0-3682818.apk",
-  "sha256": "0068c287fbd7027c85f7d223317a7878e1ec3ac81209aaacd8468ecca5c76731",
-  "sizeBytes": 51639479,
-  "notes": "Test build: suggested people now come closest first (phone contacts, friends of friends, shared parcels, same route or city), and each card says why. Phone contacts are checked again when the app opens, if you allowed it. Includes the new animations.",
-  "notes_en": "Test build: suggested people now come closest first (phone contacts, friends of friends, shared parcels, same route or city), and each card says why. Phone contacts are checked again when the app opens, if you allowed it. Includes the new animations.",
-  "notes_fr": "Version de test : les personnes suggérées vont des plus proches aux moins proches (vos contacts, leurs contacts, colis partagés, même trajet ou même ville), et chaque carte dit pourquoi. Vos contacts sont revérifiés à l'ouverture, si vous l'avez autorisé. Avec les nouvelles animations."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3682843/gomry-dev-0.12.0-3682843.apk",
+  "sha256": "d9fcaeafd9c0401bb6d9559c28aa1f3cc89732444f506ec021a07e1e1ae9390b",
+  "sizeBytes": 51737783,
+  "notes": "Test build: once you ask someone to connect, every page shows it at once, including the list from your phone contacts. Notifications keep trying to register when Google can't be reached. Includes closest people first and the new animations.",
+  "notes_en": "Test build: once you ask someone to connect, every page shows it at once, including the list from your phone contacts. Notifications keep trying to register when Google can't be reached. Includes closest people first and the new animations.",
+  "notes_fr": "Version de test : une fois une personne ajoutée, toutes les pages l'affichent aussitôt, y compris la liste issue de vos contacts. Les notifications réessaient de s'activer si Google est injoignable. « Argent en espèces » est écrit en toutes lettres. Avec les personnes les plus proches d'abord et les nouvelles animations."
 }
