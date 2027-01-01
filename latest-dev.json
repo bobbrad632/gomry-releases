@@ -1,11 +1,11 @@
 {
   "versionName": "0.12.0",
-  "versionCode": 3682843,
+  "versionCode": 3682863,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3682843/gomry-dev-0.12.0-3682843.apk",
-  "sha256": "d9fcaeafd9c0401bb6d9559c28aa1f3cc89732444f506ec021a07e1e1ae9390b",
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3682863/gomry-dev-0.12.0-3682863.apk",
+  "sha256": "4a26d454d15917e9bf69dd809f35d4445dd2e1cb1eb7b8a9a39ae33316710f3c",
   "sizeBytes": 51737783,
-  "notes": "Test build: once you ask someone to connect, every page shows it at once, including the list from your phone contacts. Notifications keep trying to register when Google can't be reached. Includes closest people first and the new animations.",
-  "notes_en": "Test build: once you ask someone to connect, every page shows it at once, including the list from your phone contacts. Notifications keep trying to register when Google can't be reached. Includes closest people first and the new animations.",
-  "notes_fr": "Version de test : une fois une personne ajoutée, toutes les pages l'affichent aussitôt, y compris la liste issue de vos contacts. Les notifications réessaient de s'activer si Google est injoignable. « Argent en espèces » est écrit en toutes lettres. Avec les personnes les plus proches d'abord et les nouvelles animations."
+  "notes": "Test build: a reminder when connection requests are left waiting. Once you ask someone to connect, every page shows it at once. Closest people first, and the new animations.",
+  "notes_en": "Test build: a reminder when connection requests are left waiting. Once you ask someone to connect, every page shows it at once. Closest people first, and the new animations.",
+  "notes_fr": "Version de test : un rappel quand des demandes de connexion restent sans réponse. Une fois une personne ajoutée, toutes les pages l'affichent aussitôt. Les personnes les plus proches d'abord, et les nouvelles animations."
 }
