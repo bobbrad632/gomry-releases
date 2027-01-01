@@ -1,11 +1,11 @@
 {
   "versionName": "0.12.0",
-  "versionCode": 3681697,
+  "versionCode": 3682818,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3681697/gomry-dev-0.12.0-3681697.apk",
-  "sha256": "8e4254f29ef5efd9f387ad384a7851ed25d7c3560c26533c3847fa363e5886f4",
-  "sizeBytes": 51557559,
-  "notes": "Test build: animated booking page, reward cards, Home and empty screens, the dove telling your network after a post, and a new pull to refresh. Long names fit in the booking button.",
-  "notes_en": "Test build: animated booking page, reward cards, Home and empty screens, the dove telling your network after a post, and a new pull to refresh. Long names fit in the booking button.",
-  "notes_fr": "Version de test : page de réservation, cartes de récompense, accueil et écrans vides animés, la colombe qui prévient votre réseau après une publication, et une nouvelle actualisation. Les noms longs tiennent dans le bouton de réservation."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.12.0-3682818/gomry-dev-0.12.0-3682818.apk",
+  "sha256": "0068c287fbd7027c85f7d223317a7878e1ec3ac81209aaacd8468ecca5c76731",
+  "sizeBytes": 51639479,
+  "notes": "Test build: suggested people now come closest first (phone contacts, friends of friends, shared parcels, same route or city), and each card says why. Phone contacts are checked again when the app opens, if you allowed it. Includes the new animations.",
+  "notes_en": "Test build: suggested people now come closest first (phone contacts, friends of friends, shared parcels, same route or city), and each card says why. Phone contacts are checked again when the app opens, if you allowed it. Includes the new animations.",
+  "notes_fr": "Version de test : les personnes suggérées vont des plus proches aux moins proches (vos contacts, leurs contacts, colis partagés, même trajet ou même ville), et chaque carte dit pourquoi. Vos contacts sont revérifiés à l'ouverture, si vous l'avez autorisé. Avec les nouvelles animations."
 }
