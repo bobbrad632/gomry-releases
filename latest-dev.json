@@ -1,11 +1,11 @@
 {
   "versionName": "0.13.0",
-  "versionCode": 3684093,
+  "versionCode": 3684231,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.13.0-3684093/gomry-dev-0.13.0-3684093.apk",
-  "sha256": "aacbfa791b0c08142293c90bf465956c0f2c9c364232c3b0b19fb59534019cff",
-  "sizeBytes": 52164031,
-  "notes": "Test build: promo codes, a guided tour and a First steps card.",
-  "notes_en": "Test build: promo codes, a guided tour and a First steps card.",
-  "notes_fr": "Version de test : codes promo, visite guidée et carte Premiers pas."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.13.0-3684231/gomry-dev-0.13.0-3684231.apk",
+  "sha256": "6341ff4461a8fbf44421985489adcd797f2fff98285e2d9f577b31b8dd0601f9",
+  "sizeBytes": 52771119,
+  "notes": "Test build: the team space (roles, members, announcements, feedback, pause, deliveries, history).",
+  "notes_en": "Test build: the team space (roles, members, announcements, feedback, pause, deliveries, history).",
+  "notes_fr": "Version de test : l'espace équipe (rôles, membres, annonces, retours, pause, livraisons, historique)."
 }
