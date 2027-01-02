@@ -1,11 +1,11 @@
 {
   "versionName": "0.13.0",
-  "versionCode": 3684231,
+  "versionCode": 3684402,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.13.0-3684231/gomry-dev-0.13.0-3684231.apk",
-  "sha256": "6341ff4461a8fbf44421985489adcd797f2fff98285e2d9f577b31b8dd0601f9",
-  "sizeBytes": 52771119,
-  "notes": "Test build: the team space (roles, members, announcements, feedback, pause, deliveries, history).",
-  "notes_en": "Test build: the team space (roles, members, announcements, feedback, pause, deliveries, history).",
-  "notes_fr": "Version de test : l'espace équipe (rôles, membres, annonces, retours, pause, livraisons, historique)."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.13.0-3684402/gomry-dev-0.13.0-3684402.apk",
+  "sha256": "f997b20580d5081de9e8642dad4e1ac9a5b9eb229008ac54d3fea11516338993",
+  "sizeBytes": 53752689,
+  "notes": "Test build: new doves, people and landscape, and 15 portraits to pick as a profile picture.",
+  "notes_en": "Test build: new doves, people and landscape, and 15 portraits to pick as a profile picture.",
+  "notes_fr": "Version de test : nouvelles colombes, nouveaux personnages et paysage, et 15 portraits à choisir comme photo de profil."
 }
