@@ -1,11 +1,11 @@
 {
   "versionName": "0.13.0",
-  "versionCode": 3683172,
+  "versionCode": 3684093,
   "minVersionCode": 0,
-  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.13.0-3683172/gomry-dev-0.13.0-3683172.apk",
-  "sha256": "2b1ff7761a06ffea4164fbce61456913e9b0dbd68db91c7d2ce7f9b2d6cc2ae1",
-  "sizeBytes": 51918163,
-  "notes": "Test build: invite friends and earn credits, with a new page, cards and animations.",
-  "notes_en": "Test build: invite friends and earn credits, with a new page, cards and animations.",
-  "notes_fr": "Version de test : invitez des amis et gagnez des crédits, avec une nouvelle page, des cartes et des animations."
+  "apkUrl": "https://github.com/bobbrad632/gomry-releases/releases/download/dev-0.13.0-3684093/gomry-dev-0.13.0-3684093.apk",
+  "sha256": "aacbfa791b0c08142293c90bf465956c0f2c9c364232c3b0b19fb59534019cff",
+  "sizeBytes": 52164031,
+  "notes": "Test build: promo codes, a guided tour and a First steps card.",
+  "notes_en": "Test build: promo codes, a guided tour and a First steps card.",
+  "notes_fr": "Version de test : codes promo, visite guidée et carte Premiers pas."
 }
